@@ -8,13 +8,16 @@ On a phone, open the link and add it to the home screen. Stay online until the a
 
 ## Run
 
-Requires Node.js 22.12+ (tested with Node 24).
+Requires Node.js 22.12+. To set up an existing checkout on a new PC, run these commands from the `main` branch.
 
 ```sh
+git pull --ff-only origin main
 npm ci
-npm run dev
 npm run check
+npm run preview
 ```
+
+Open the local address printed by the preview. After a restart, run `npm run preview` from the project folder to use the saved build again. For development with live updates, run `npm run dev`.
 
 `npm run build` creates `dist/` and its content-versioned offline service worker. `npm run preview` serves the production build locally. Pull requests must pass the privacy scan, tests, TypeScript build, and production build. A merge to protected `main` deploys that same verified `dist/` artifact to the `coqui-kickoff` Cloudflare Pages project through GitHub Actions. `npm run deploy` remains the owner-recovery path using the operator's Wrangler login. Use the Pages command in the package script; `wrangler deploy` targets Workers and would reintroduce the account's Workers hostname.
 

@@ -18,6 +18,8 @@ Start with about 8–12 minutes of language practice per day, adjusting to the l
 
 The seven lessons contain 42 phrases. Each has six phrase-learning cards followed by six Spanish-to-English questions and six English-to-Spanish responses: 84 core answer prompts across the starter week. Each phrase also has context, normal/slow audio, a stress guide, and optional speaking/recording. Missed prompts recur, and spaced reviews are repeatable; there is no second-week or intermediate curriculum yet. All lessons remain available; the learner can repeat one or move at a different pace. The game is an original arcade running challenge, available immediately on mobile or desktop with no lesson prerequisites or play limits. All 30 active 1997 teams are selectable, including the Giants, with a different opponent chosen by the learner. It supplies an enjoyable reason to return, but does not replace speaking with people.
 
+On a new PC, choose the lesson you last practiced from the seven days in Training camp. The new browser builds its review schedule as you answer phrases there. Your previous schedule stays in the browser where you practiced.
+
 ## What the app practices
 
 1. **Meaning before recall.** Each phrase starts with Spanish, an English meaning, a real situation, a syllable/stress guide, and optional speech playback. English support makes the task comprehensible for a beginner.
